@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+body {
+  background-color: #000; /* base dark background */
+  color: white;
+  background-image: radial-gradient(
+    circle at center,
+    rgba(234, 179, 8, 0.35) 0%,
+    rgba(234, 179, 8, 0.25) 20%,
+    rgba(234, 179, 8, 0.15) 35%,
+    rgba(0, 0, 0, 0.95) 70%
+  );
+
+  background-repeat: no-repeat;
+  background-size: 1200px 1200px;
+  background-position: center top;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.animate-fadeUp {
+  animation: fadeUp 0.8s ease forwards;
+}
+
+.animate-fadeIn {
+  animation: fadeIn 1s ease forwards;
+}
